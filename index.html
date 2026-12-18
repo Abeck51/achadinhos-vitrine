@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Achadinhos da Lu — Achadinhos, cupons e ofertas todos os dias</title>
+<meta name="description" content="Achadinhos de casa, cozinha, tech, moda e beleza com preço baixo. Ofertas selecionadas do Mercado Livre e Shopee, atualizadas todo dia.">
+<meta property="og:title" content="Achadinhos da Lu — Achadinhos e ofertas todos os dias">
+<meta property="og:description" content="Os melhores achadinhos do Mercado Livre e Shopee em um só lugar.">
+<meta name="theme-color" content="#1a0533">
+<style>
+:root{--roxo:#4a0e7a;--rosa:#c2185b;--escuro:#1a0533;--amarelo:#ffd600;--verde:#25d366;--txt:#fff;--card:#24103d}
+*{box-sizing:border-box}
+body{margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;color:var(--txt);background:linear-gradient(160deg,#1a0533 0%,#3a0d63 45%,#8e1b66 100%);min-height:100vh}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1120px;margin:0 auto;padding:20px 16px 64px}
+header{display:flex;flex-direction:column;align-items:center;text-align:center;padding:18px 0 8px}
+.logo{font-weight:900;font-size:30px;letter-spacing:.5px}
+.handle{opacity:.75;font-size:14px;margin-top:4px}
+.tag{margin-top:14px;background:var(--amarelo);color:#1c0828;font-weight:800;border-radius:999px;padding:9px 18px;font-size:15px}
+.bio{margin:14px 0 0;max-width:640px;opacity:.92;line-height:1.45;font-size:15px}
+.cta-wa{display:inline-flex;align-items:center;gap:8px;margin-top:16px;background:var(--verde);color:#fff;font-weight:800;border-radius:999px;padding:14px 22px;font-size:16px;box-shadow:0 8px 24px rgba(0,0,0,.25)}
+.cta-ml{display:inline-flex;align-items:center;gap:8px;margin-top:10px;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.3);color:#fff;font-weight:700;border-radius:999px;padding:11px 20px;font-size:14px}
+.lojas{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px;margin:26px 0 6px}
+.loja{background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.16);border-radius:18px;padding:12px 8px;text-align:center;cursor:pointer;transition:.15s;font-size:13px;font-weight:700}
+.loja:hover,.loja.ativa{background:rgba(255,214,0,.2);border-color:var(--amarelo);transform:translateY(-1px)}
+.loja .ico{display:block;font-size:26px;margin-bottom:4px}
+.loja small{display:block;font-weight:500;opacity:.75;margin-top:3px}
+.busca{display:flex;gap:10px;margin:18px 0 6px;flex-wrap:wrap;align-items:center}
+.busca input{flex:1;min-width:220px;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.22);color:#fff;border-radius:14px;padding:13px 16px;font-size:15px;outline:none}
+.busca input::placeholder{color:rgba(255,255,255,.65)}
+.chips{display:flex;gap:8px;overflow-x:auto;padding:10px 0 4px}
+.chip{white-space:nowrap;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.18);border-radius:999px;padding:9px 14px;font-size:13px;font-weight:700;cursor:pointer}
+.chip.ativa{background:#fff;color:#2a0b45;border-color:#fff}
+.resultado{margin:12px 0 4px;opacity:.8;font-size:14px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:14px;margin-top:12px}
+.card{background:var(--card);border:1px solid rgba(255,255,255,.12);border-radius:20px;overflow:hidden;display:flex;flex-direction:column;box-shadow:0 8px 22px rgba(0,0,0,.22)}
+.foto{background:#fff;aspect-ratio:1/1;display:flex;align-items:center;justify-content:center;position:relative}
+.foto img{width:100%;height:100%;object-fit:contain}
+.selo{position:absolute;top:10px;left:10px;background:#e53935;color:#fff;font-weight:800;border-radius:999px;padding:5px 10px;font-size:12px}
+.mp{position:absolute;top:10px;right:10px;background:rgba(0,0,0,.72);color:#fff;font-weight:700;border-radius:999px;padding:5px 9px;font-size:11px}
+.corpo{padding:12px;display:flex;flex-direction:column;gap:7px;flex:1}
+.titulo{font-size:13px;line-height:1.35;font-weight:600;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;min-height:35px}
+.preco{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap}
+.preco b{font-size:20px}
+.preco s{opacity:.6;font-size:12px}
+.vendas{font-size:11px;opacity:.65}
+.btn{margin-top:auto;display:block;text-align:center;background:linear-gradient(90deg,var(--amarelo),#ffb300);color:#240833;font-weight:900;border-radius:12px;padding:11px 10px;font-size:14px}
+.btn:hover{filter:brightness(1.05)}
+footer{margin-top:34px;padding-top:18px;border-top:1px solid rgba(255,255,255,.15);font-size:12px;line-height:1.55;opacity:.78;text-align:center}
+footer a{text-decoration:underline}
+.vazio{display:none;text-align:center;padding:36px 10px;opacity:.8}
+@media(max-width:480px){.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.titulo{font-size:12px}.preco b{font-size:17px}.btn{padding:10px 6px;font-size:13px}.lojas{grid-template-columns:repeat(3,1fr)}.loja{font-size:12px;padding:10px 4px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="logo">ACHADINHOS 🔥</div>
+    <div class="handle">@lu_bhz_outlier</div>
+    <div class="tag">Ofertas novas todo dia</div>
+    <p class="bio">Casa, cozinha, tech, moda, beleza e mais — achadinhos baratos do Mercado Livre e Shopee selecionados a dedo. 🤝 Alguns links são de afiliado: a comissão não muda o preço pra você.</p>
+    <a class="cta-wa" href="https://chat.whatsapp.com/GX3Ev3bccu3BNiv8JnWhh3" target="_blank" rel="noopener">💬 Entrar no grupo grátis do WhatsApp</a>
+    <a class="cta-ml" href="https://meli.la/1qQkpQu" target="_blank" rel="noopener sponsored">🛒 Ver loja completa no Mercado Livre (65 produtos)</a>
+  </header>
+
+  <section class="lojas" id="lojas"></section>
+
+  <div class="busca">
+    <input id="q" type="search" placeholder="Buscar achadinho (ex: fone, cozinha, tênis…)">
+  </div>
+  <div class="chips" id="chips"></div>
+  <div class="resultado" id="resultado"></div>
+  <div class="grid" id="grid"></div>
+  <div class="vazio" id="vazio">Nenhum achadinho encontrado nessa busca. Tente outra categoria. 👀</div>
+
+  <footer>
+    <div>Preços e disponibilidade podem mudar a qualquer momento — confira no site do vendedor antes de comprar.</div>
+    <div>Comissão de afiliado sem custo extra para você. · <a href="https://chat.whatsapp.com/GX3Ev3bccu3BNiv8JnWhh3" target="_blank" rel="noopener">Grupo do WhatsApp</a></div>
+    <div style="margin-top:8px;opacity:.65">Atualizado em 18/12/2026 20:22 · 148 achadinhos · Achadinhos da Lu</div>
+  </footer>
+</div>
+<script src="dados.js"></script>
+<script>
+(function(){
+  const D = window.VITRINE || {itens:[],categorias:[]};
+  const itens = D.itens || [];
+  const categorias = D.categorias || [];
+  let catAtiva = 'todos';
+  let termo = '';
+  const grid = document.getElementById('grid');
+  const chips = document.getElementById('chips');
+  const lojas = document.getElementById('lojas');
+  const resultado = document.getElementById('resultado');
+  const vazio = document.getElementById('vazio');
+  const fmt = v => 'R$ ' + (Math.round(v*100)/100).toFixed(2).replace('.',',');
+
+  function contar(slug){ return slug==='todos' ? itens.length : itens.filter(i=>i.categoria===slug).length; }
+
+  function renderChips(){
+    chips.innerHTML = '';
+    categorias.forEach(c=>{
+      const b=document.createElement('button');
+      b.className='chip'+(c.slug===catAtiva?' ativa':'');
+      b.textContent=c.icone+' '+c.nome;
+      b.onclick=()=>{catAtiva=c.slug; renderChips(); render();};
+      chips.appendChild(b);
+    });
+  }
+  function renderLojas(){
+    lojas.innerHTML='';
+    categorias.filter(c=>c.slug!=='todos' && contar(c.slug)>0).forEach(c=>{
+      const d=document.createElement('div');
+      d.className='loja'+(c.slug===catAtiva?' ativa':'');
+      d.innerHTML='<span class="ico">'+c.icone+'</span>'+c.nome+'<small>'+contar(c.slug)+' itens</small>';
+      d.onclick=()=>{catAtiva=c.slug; renderChips(); render(); window.scrollTo({top:document.getElementById('chips').offsetTop-12,behavior:'smooth'});};
+      lojas.appendChild(d);
+    });
+  }
+  function render(){
+    renderLojas();
+    const t = termo.trim().toLowerCase();
+    const filtrados = itens.filter(i=>{
+      if(catAtiva!=='todos' && i.categoria!==catAtiva) return false;
+      if(t && !(i.titulo||'').toLowerCase().includes(t)) return false;
+      return true;
+    });
+    resultado.textContent = filtrados.length + ' achadinho' + (filtrados.length===1?'':'s') + (catAtiva!=='todos'?' em '+((categorias.find(c=>c.slug===catAtiva)||{}).nome||''):'');
+    grid.innerHTML='';
+    vazio.style.display = filtrados.length? 'none':'block';
+    filtrados.slice(0,240).forEach(i=>{
+      const a=document.createElement('a');
+      a.className='card'; a.href=i.link; a.target='_blank'; a.rel='noopener sponsored';
+      const desc = i.desconto ? '<span class="selo">-'+i.desconto+'%</span>' : '';
+      const antigo = (i.preco_antigo && i.preco_antigo>i.preco) ? '<s>'+fmt(i.preco_antigo)+'</s>' : '';
+      const vendas = i.vendas ? '<span class="vendas">'+i.vendas+' vendas</span>' : '';
+      a.innerHTML = '<div class="foto"><img loading="lazy" src="'+i.imagem+'" alt=""><div class="'+ (i.desconto?'':'') +'">'+desc+'</div><span class="mp">'+i.marketplace+'</span></div>'+
+        '<div class="corpo"><div class="titulo">'+i.titulo.replace(/</g,'&lt;')+'</div>'+
+        '<div class="preco"><b>'+fmt(i.preco)+'</b>'+antigo+'</div>'+vendas+
+        '<span class="btn">Ver oferta →</span></div>';
+      grid.appendChild(a);
+    });
+  }
+  document.getElementById('q').addEventListener('input', e=>{termo=e.target.value; render();});
+  renderChips(); render();
+})();
+</script>
+</body>
+</html>
