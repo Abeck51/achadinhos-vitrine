@@ -2,7 +2,7 @@
 
 Gerada por `python3 007_achadinhos/gerar_vitrine.py`.
 
-- 148 produtos (85 Shopee, 63 Mercado Livre)
+- 207 produtos (87 Shopee, 120 Mercado Livre)
 - Todos os links são os oficiais do pool/coletor (sem inventar link).
 - Para atualizar: rode o gerador de novo e republicar.
 
