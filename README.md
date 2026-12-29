@@ -19,11 +19,3 @@ Depois coloque a URL pública no link da bio do Instagram e nos CTAs.
 - Lista pública do Mercado Livre (65 produtos): https://meli.la/1qQkpQu
 - Shopee: ativar a Vitrine do Afiliado no app (Eu > Programa de Criadores e
   Afiliados > Conta > Vitrine do Afiliado); a URL fica em `vitrines.json`.
-
-## Preview público temporário (18/12/2026)
-
-- URL atual: https://rebecca-thousand-proceed-pope.trycloudflare.com
-- Serviços: `achadinhos-vitrine.service` (http.server :8080) e
-  `achadinhos-vitrine-tunnel.service` (cloudflared quick tunnel).
-- A URL muda se o túnel for reiniciado; para a bio do Instagram, publicar em
-  um host permanente (Netlify Drop / Cloudflare Pages / GitHub Pages).
